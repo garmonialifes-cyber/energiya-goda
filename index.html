@@ -385,7 +385,7 @@
     }
     .live-close:hover { background: #fff; color: var(--deep); transform: translateY(-1px); }
     .live-close:active { transform: scale(.98); }
-    .live-stage { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 48px; padding-block: 32px; flex: 1; }
+    .live-stage { display: grid; grid-template-columns: minmax(0, 1fr); gap: 48px; padding-block: 32px; flex: 1; }
     .live-viewer { min-width: 0; }
     .live-label { color: #ffd9a8; font-size: 11px; font-weight: 800; letter-spacing: .15em; text-transform: uppercase; }
     .live-number-line { display: grid; grid-template-columns: 190px 1fr; gap: 28px; align-items: center; margin-top: 12px; }
@@ -406,6 +406,7 @@
     .live-question { max-width: 28ch; margin-top: 8px; color: #fff; font: clamp(27px, 3vw, 40px)/1.2 var(--display); }
     .live-comment { margin-top: 12px; color: #ffd9a8; font-size: 14px; }
     .live-host { min-width: 0; padding: 26px; border-radius: 26px; background: rgba(255, 255, 255, .08); border: 1px solid rgba(255, 255, 255, .18); align-self: start; }
+    .live-host[hidden] { display: none !important; }
     .live-host-cue { margin-top: 14px; color: #fff; font-size: 18px; line-height: 1.65; }
     .live-host-focus { margin-top: 22px; padding-top: 20px; border-top: 1px solid rgba(255, 255, 255, .22); }
     .live-host-focus p:last-child { margin-top: 8px; color: #f4ecff; line-height: 1.6; }
@@ -454,7 +455,7 @@
       .result-number { font-size: 68px; }
       .detail-row { grid-template-columns: 1fr; gap: 4px; }
       .guide-copy { grid-column: 5 / -1; }
-      .live-stage { grid-template-columns: minmax(0, 1fr) 280px; gap: 32px; }
+      .live-stage { grid-template-columns: minmax(0, 1fr); gap: 32px; }
       .live-number-line { grid-template-columns: 140px 1fr; }
       .live-number { font-size: 140px; }
       .live-summary { font-size: 15px; }
@@ -661,7 +662,6 @@
 
       <div class="live-stage">
         <section class="live-viewer" aria-live="polite" aria-atomic="true" aria-label="Материал для зрителей">
-          <p class="live-label">Сейчас обсуждаем</p>
           <div class="live-number-line">
             <span class="live-number" id="live-number">1</span>
             <h3 class="live-number-title" id="live-number-title">Год нового цикла</h3>
@@ -674,7 +674,7 @@
           </div>
         </section>
 
-        <aside class="live-host" aria-label="Подсказки для ведущего">
+        <aside class="live-host" aria-label="Подсказки для ведущего" hidden>
           <p class="live-label">Подсказка ведущему</p>
           <p class="live-host-cue" id="live-host-cue">Подчеркните: новый цикл не требует начинать всё сразу. Помогите зрителям назвать один посильный первый шаг.</p>
           <div class="live-host-focus">
