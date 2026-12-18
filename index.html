@@ -181,6 +181,13 @@
     .guide-copy { grid-column: 6 / span 5; max-width: 68ch; }
     .guide-copy p + p { margin-top: 16px; }
     .example { margin-top: 20px; padding-block: 16px; border-block: 1px solid var(--line); color: var(--heading); font: 24px/1.5 var(--display); }
+    .more { border-top: 1px solid var(--line); background: var(--sheet); }
+    .more-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-block: 40px; }
+    .more-text { color: var(--heading); font: clamp(24px, 2.6vw, 34px)/1.2 var(--display); letter-spacing: -.02em; max-width: 24ch; text-wrap: balance; }
+    .more-link { display: inline-flex; align-items: center; min-height: 56px; padding: 14px 28px; border: 1px solid var(--accent); border-radius: 999px; background: var(--accent); color: var(--button-text); font-weight: 700; text-decoration: none; white-space: nowrap; transition: transform 180ms ease-out, background-color 180ms ease-out; }
+    .more-link:hover { background: var(--accent-soft); transform: translateY(-2px); }
+    .more-link:active { transform: scale(.98); }
+    .live-more { color: var(--paper); font-weight: 700; text-underline-offset: 4px; }
     .footer { border-top: 1px solid var(--line); padding-block: 28px 40px; display: flex; justify-content: space-between; gap: 24px; color: var(--muted); font-size: 12px; }
     .footer p:first-child { max-width: 70ch; }
     .live-open-button {
@@ -326,6 +333,8 @@
       .guide { display: block; padding-bottom: 48px; }
       .guide-copy { margin-top: 24px; }
       .footer { display: block; }
+      .more-inner { display: block; }
+      .more-link { margin-top: 20px; }
       .footer p + p { margin-top: 12px; }
     }
     @media (prefers-reduced-motion: reduce) {
@@ -335,7 +344,7 @@
     @media print {
       @page { margin: 18mm; }
       body { background: var(--sheet); }
-      .masthead, .hero, .entry, .guide, .footer, .actions, .copy-status, .empty-state, .live-mode { display: none !important; }
+      .masthead, .hero, .entry, .guide, .more, .footer, .actions, .copy-status, .empty-state, .live-mode { display: none !important; }
       .shell { width: 100%; }
       .calculator { display: block; margin: 0; padding: 0; border: 0; }
       .result { display: block; border: 0; padding: 0; margin: 0; }
@@ -457,6 +466,13 @@
     </section>
   </main>
 
+  <section class="more" aria-labelledby="more-title">
+    <div class="more-inner shell">
+      <h2 class="more-text" id="more-title">Хотите узнать про энергию своего года больше?</h2>
+      <a class="more-link" href="https://t.me/antonova_life5" target="_blank" rel="noopener">Подпишитесь в Telegram</a>
+    </div>
+  </section>
+
   <footer class="footer shell">
     <p>Нумерология — практика самонаблюдения. Воспринимайте расшифровку как повод для размышлений и личного планирования, а не как точный прогноз.</p>
     <p>Ваш личный год · 2027</p>
@@ -513,7 +529,7 @@
 
       <footer class="live-footer">
         <p><strong>Для зрителей:</strong> день рождения + месяц рождения + 2. В комментариях достаточно указать только итоговое число.</p>
-        <p class="live-shortcuts">← → — переключить число · Esc — выйти</p>
+        <p class="live-shortcuts">Хотите узнать больше? Подпишитесь: <a class="live-more" href="https://t.me/antonova_life5" target="_blank" rel="noopener">t.me/antonova_life5</a><br>← → — переключить число · Esc — выйти</p>
       </footer>
     </div>
   </div>
