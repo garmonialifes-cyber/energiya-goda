@@ -185,6 +185,8 @@
     .more-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-block: 40px; }
     .more-text { color: var(--heading); font: clamp(24px, 2.6vw, 34px)/1.2 var(--display); letter-spacing: -.02em; max-width: 24ch; text-wrap: balance; }
     .more-link { display: inline-flex; align-items: center; min-height: 56px; padding: 14px 28px; border: 1px solid var(--accent); border-radius: 999px; background: var(--accent); color: var(--button-text); font-weight: 700; text-decoration: none; white-space: nowrap; transition: transform 180ms ease-out, background-color 180ms ease-out; }
+    .more-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 12px; }
+    .more-link--ghost { background: transparent; border-color: var(--heading); }
     .more-link:hover { background: var(--accent-soft); transform: translateY(-2px); }
     .more-link:active { transform: scale(.98); }
     .live-more { color: var(--paper); font-weight: 700; text-underline-offset: 4px; }
@@ -334,7 +336,7 @@
       .guide-copy { margin-top: 24px; }
       .footer { display: block; }
       .more-inner { display: block; }
-      .more-link { margin-top: 20px; }
+      .more-actions { margin-top: 20px; justify-content: flex-start; }
       .footer p + p { margin-top: 12px; }
     }
     @media (prefers-reduced-motion: reduce) {
@@ -469,7 +471,10 @@
   <section class="more" aria-labelledby="more-title">
     <div class="more-inner shell">
       <h2 class="more-text" id="more-title">Хотите узнать про энергию своего года больше?</h2>
-      <a class="more-link" href="https://t.me/antonova_life5" target="_blank" rel="noopener">Подпишитесь в Telegram</a>
+      <div class="more-actions">
+        <a class="more-link" href="https://t.me/TatAntonovaHR" target="_blank" rel="noopener">Пишите @TatAntonovaHR</a>
+        <a class="more-link more-link--ghost" href="https://t.me/antonova_life5" target="_blank" rel="noopener">Приглашаю в свой канал 🤗</a>
+      </div>
     </div>
   </section>
 
@@ -529,7 +534,7 @@
 
       <footer class="live-footer">
         <p><strong>Для зрителей:</strong> день рождения + месяц рождения + 2. В комментариях достаточно указать только итоговое число.</p>
-        <p class="live-shortcuts">Хотите узнать больше? Подпишитесь: <a class="live-more" href="https://t.me/antonova_life5" target="_blank" rel="noopener">t.me/antonova_life5</a><br>← → — переключить число · Esc — выйти</p>
+        <p class="live-shortcuts">Хотите узнать больше? Пишите <a class="live-more" href="https://t.me/TatAntonovaHR" target="_blank" rel="noopener">@TatAntonovaHR</a> · канал <a class="live-more" href="https://t.me/antonova_life5" target="_blank" rel="noopener">t.me/antonova_life5</a><br>← → — переключить число · Esc — выйти</p>
       </footer>
     </div>
   </div>
