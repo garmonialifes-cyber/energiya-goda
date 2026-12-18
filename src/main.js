@@ -335,6 +335,9 @@ function closeLiveMode() {
 }
 
 openLiveButton.addEventListener("click", openLiveMode);
+
+// Режим эфира открывается по ссылке с ?efir или #efir — для ведущей, на главной кнопки нет.
+if (new URLSearchParams(location.search).has("efir") || location.hash === "#efir") openLiveMode();
 closeLiveButton.addEventListener("click", closeLiveMode);
 
 liveNumberButtons.forEach((button) => {

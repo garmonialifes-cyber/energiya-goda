@@ -345,6 +345,7 @@
       box-shadow: 0 14px 28px -14px rgba(26, 11, 69, .8);
       transition: transform 180ms ease-out, background-color 180ms ease-out;
     }
+    .live-open-button[hidden] { display: none !important; }
     .live-open-button:hover { background: var(--violet); transform: translateY(-2px); }
     .live-open-button:active { transform: scale(.98); }
     body.live-open { overflow: hidden; }
@@ -524,7 +525,7 @@
 <body>
   <header class="masthead shell">
     <p class="masthead-title">Нумерологический калькулятор 2027<span class="masthead-author">Татьяна Антонова</span></p>
-    <button class="live-open-button" id="open-live" type="button" aria-haspopup="dialog" aria-controls="live-mode">Режим эфира</button>
+    <button class="live-open-button" id="open-live" type="button" hidden aria-haspopup="dialog" aria-controls="live-mode">Режим эфира</button>
   </header>
 
   <main>
