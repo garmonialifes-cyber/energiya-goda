@@ -207,6 +207,7 @@ form.addEventListener("submit", (event) => {
 
   currentResult = { ...date, ...reduced, meaning, calculation };
   resultNumber.textContent = reduced.number;
+  document.querySelector("#result").dataset.n = String(reduced.number);
   resultTitle.textContent = meaning.title;
   resultSummary.textContent = meaning.summary;
   resultTheme.textContent = meaning.theme;
@@ -288,6 +289,7 @@ function setLiveNumber(number, moveFocus = false) {
   selectedLiveNumber = number;
   const meaning = meanings[number];
   liveNumber.textContent = number;
+  liveMode.dataset.n = String(number);
   liveNumberTitle.textContent = meaning.title;
   liveSummary.textContent = meaning.summary;
   liveQuestion.textContent = liveContent[number].question;
